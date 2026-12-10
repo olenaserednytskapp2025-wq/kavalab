@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400">
+  <circle cx="260" cy="200" r="180" fill="#f3e9dc"/>
+  <!-- ваги -->
+  <rect x="120" y="290" width="280" height="40" rx="12" fill="#37241a"/>
+  <rect x="150" y="300" width="90" height="20" rx="4" fill="#2f8f7b"/>
+  <text x="195" y="315" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#fffaf3" text-anchor="middle">18.0 g</text>
+  <ellipse cx="260" cy="282" rx="130" ry="14" fill="#865832"/>
+  <!-- купка зерен -->
+  <g fill="#6b432a" stroke="#37241a" stroke-width="3">
+    <g transform="translate(200 262) rotate(-20)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(240 268) rotate(10)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(282 262) rotate(-8)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(322 268) rotate(25)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(222 242) rotate(30)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(262 240) rotate(-12)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(302 244) rotate(15)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+    <g transform="translate(262 218) rotate(5)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+  </g>
+  <!-- колба -->
+  <g transform="translate(360 60)">
+    <path d="M30 0h40v8h-6v44l34 58a14 14 0 0 1-12 21H14a14 14 0 0 1-12-21l34-58V8h-6z" fill="#fff" stroke="#37241a" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M12 96h76l9 15a8 8 0 0 1-7 12H10a8 8 0 0 1-7-12z" fill="#6b432a"/>
+  </g>
+  <!-- термометр -->
+  <g transform="translate(110 70)">
+    <rect x="0" y="0" width="22" height="130" rx="11" fill="#fff" stroke="#37241a" stroke-width="5"/>
+    <rect x="7" y="50" width="8" height="70" rx="4" fill="#c0392b"/>
+    <circle cx="11" cy="138" r="18" fill="#c0392b" stroke="#37241a" stroke-width="5"/>
+    <text x="40" y="60" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#37241a">93°C</text>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+# CI/CD: тести → production-збірка → деплой на Netlify при кожному push у main.
+# Потрібні секрети репозиторію (Settings → Secrets and variables → Actions):
+#   NETLIFY_AUTH_TOKEN — персональний токен Netlify (User settings → Applications)
+#   NETLIFY_SITE_ID    — API ID сайту (Site configuration → General → Site details)
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Встановлення залежностей
+        run: npm install --no-audit --no-fund
+      - name: Модульні тести (валідація, data.json)
+        run: npm test
+      - name: Production-збірка (Tailwind CLI → dist/)
+        run: npm run build
+      - name: Валідація HTML
+        run: npm run validate:html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+
+  lighthouse:
+    needs: test-and-build
+    runs-on: ubuntu-latest
+    # Аудит не блокує деплой: це інструмент пошуку проблем, а не «прохідний бал»
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - name: Lighthouse CI
+        run: npx --yes @lhci/cli@0.14.x autorun
+        env:
+          LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
+
+  deploy:
+    needs: test-and-build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://kavalab.netlify.app
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - name: Перевірка секретів
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ] || [ -z "$NETLIFY_SITE_ID" ]; then
+            echo "::error::Додайте секрети NETLIFY_AUTH_TOKEN і NETLIFY_SITE_ID у налаштуваннях репозиторію"
+            exit 1
+          fi
+      - name: Деплой на Netlify
+        run: npx --yes netlify-cli@17 deploy --dir=dist --prod --message "Deploy ${GITHUB_SHA::7}"
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}

@@ -1,0 +1,83 @@
+{
+  "menu": [
+    { "id": "espresso", "name": "Еспресо", "category": "espresso", "price": 45, "volume": "40 мл", "kcal": 5, "description": "Класичний еспресо на суміші 80/20 арабіки та робусти. Щільне тіло, нотки шоколаду й горіха.", "tags": ["класика"], "popular": false, "vegan": true },
+    { "id": "doppio", "name": "Доппіо", "category": "espresso", "price": 60, "volume": "80 мл", "kcal": 10, "description": "Подвійна порція еспресо для тих, кому потрібен швидкий старт дня.", "tags": ["міцно"], "popular": false, "vegan": true },
+    { "id": "americano", "name": "Американо", "category": "espresso", "price": 55, "volume": "250 мл", "kcal": 10, "description": "Еспресо, розбавлений гарячою водою. Легкий і чистий смак.", "tags": ["класика"], "popular": true, "vegan": true },
+    { "id": "cappuccino", "name": "Капучино", "category": "milk", "price": 70, "volume": "250 мл", "kcal": 120, "description": "Еспресо, молоко і щільна оксамитова пінка у класичній пропорції.", "tags": ["хіт"], "popular": true, "vegan": false },
+    { "id": "latte", "name": "Лате", "category": "milk", "price": 75, "volume": "350 мл", "kcal": 180, "description": "М'який напій з великою кількістю молока і тонким шаром пінки.", "tags": ["хіт"], "popular": true, "vegan": false },
+    { "id": "flatwhite", "name": "Флет-вайт", "category": "milk", "price": 80, "volume": "200 мл", "kcal": 110, "description": "Подвійний ристрето і шовковисте молоко: більше кави, менше пінки.", "tags": ["міцно"], "popular": false, "vegan": false },
+    { "id": "raf-vanilla", "name": "Раф ванільний", "category": "milk", "price": 90, "volume": "300 мл", "kcal": 290, "description": "Еспресо, вершки та ванільний цукор, збиті разом у ніжну кремову текстуру.", "tags": ["солодке"], "popular": true, "vegan": false },
+    { "id": "raf-lavender", "name": "Лавандовий раф", "category": "milk", "price": 95, "volume": "300 мл", "kcal": 300, "description": "Авторський раф з лавандовим сиропом і квітковим ароматом.", "tags": ["новинка", "авторське"], "popular": false, "vegan": false },
+    { "id": "matcha", "name": "Матча-лате", "category": "tea", "price": 95, "volume": "350 мл", "kcal": 160, "description": "Японський зелений чай матча з молоком на вибір. Енергія без кави.", "tags": ["без кави"], "popular": false, "vegan": true },
+    { "id": "chai", "name": "Чай масала", "category": "tea", "price": 70, "volume": "350 мл", "kcal": 140, "description": "Чорний чай зі спеціями: кориця, кардамон, імбир, гвоздика.", "tags": ["без кави", "пряне"], "popular": false, "vegan": false },
+    { "id": "berry-tea", "name": "Ягідний чай", "category": "tea", "price": 60, "volume": "400 мл", "kcal": 70, "description": "Гарячий чай з малиною, смородиною та апельсином.", "tags": ["без кави"], "popular": false, "vegan": true },
+    { "id": "cocoa", "name": "Какао з маршмелоу", "category": "tea", "price": 75, "volume": "300 мл", "kcal": 260, "description": "Насичене какао на молоці з хмаринкою маршмелоу.", "tags": ["для дітей", "без кави"], "popular": false, "vegan": false },
+    { "id": "cold-brew", "name": "Колд брю", "category": "cold", "price": 85, "volume": "300 мл", "kcal": 5, "description": "Кава холодного заварювання: 16 годин екстракції, м'який смак без гіркоти.", "tags": ["холодне"], "popular": true, "vegan": true },
+    { "id": "espresso-tonic", "name": "Еспресо-тонік", "category": "cold", "price": 90, "volume": "300 мл", "kcal": 60, "description": "Тонік, лід, скибочка апельсина і шот еспресо зверху.", "tags": ["холодне", "освіжає"], "popular": false, "vegan": true },
+    { "id": "iced-latte", "name": "Айс-лате", "category": "cold", "price": 85, "volume": "400 мл", "kcal": 150, "description": "Еспресо, холодне молоко і лід. Можна з будь-яким сиропом.", "tags": ["холодне"], "popular": false, "vegan": false },
+    { "id": "cheesecake", "name": "Чізкейк Нью-Йорк", "category": "dessert", "price": 110, "volume": "150 г", "kcal": 420, "description": "Класичний запечений чізкейк на пісочній основі.", "tags": ["десерт"], "popular": true, "vegan": false },
+    { "id": "croissant", "name": "Круасан вершковий", "category": "dessert", "price": 65, "volume": "80 г", "kcal": 330, "description": "Листковий круасан на вершковому маслі, випікаємо щоранку.", "tags": ["випічка"], "popular": false, "vegan": false },
+    { "id": "brownie", "name": "Брауні", "category": "dessert", "price": 70, "volume": "90 г", "kcal": 380, "description": "Шоколадний брауні з вологою серединкою і волоськими горіхами.", "tags": ["десерт"], "popular": false, "vegan": false }
+  ],
+  "categories": [
+    { "id": "espresso", "name": "Еспресо-напої" },
+    { "id": "milk", "name": "З молоком" },
+    { "id": "cold", "name": "Холодні" },
+    { "id": "tea", "name": "Без кави" },
+    { "id": "dessert", "name": "Десерти" }
+  ],
+  "builder": {
+    "bases": [
+      { "id": "espresso", "name": "Еспресо", "price": 45, "milk": "none", "coffee": true, "sizes": ["S"], "fixedMl": 40, "iced": false, "kcal": 5 },
+      { "id": "americano", "name": "Американо", "price": 50, "milk": "optional", "coffee": true, "sizes": ["S", "M", "L"], "iced": true, "kcal": 10 },
+      { "id": "cappuccino", "name": "Капучино", "price": 60, "milk": "required", "coffee": true, "sizes": ["S", "M", "L"], "iced": false, "kcal": 20 },
+      { "id": "latte", "name": "Лате", "price": 65, "milk": "required", "coffee": true, "sizes": ["S", "M", "L"], "iced": true, "kcal": 20 },
+      { "id": "flatwhite", "name": "Флет-вайт", "price": 70, "milk": "required", "coffee": true, "sizes": ["S", "M"], "iced": false, "kcal": 20 },
+      { "id": "raf", "name": "Раф", "price": 80, "milk": "required", "coffee": true, "sizes": ["S", "M", "L"], "iced": true, "kcal": 150 },
+      { "id": "matcha", "name": "Матча", "price": 75, "milk": "optional", "coffee": false, "sizes": ["S", "M", "L"], "iced": true, "kcal": 10 },
+      { "id": "cocoa", "name": "Какао", "price": 60, "milk": "required", "coffee": false, "sizes": ["S", "M", "L"], "iced": true, "kcal": 120 }
+    ],
+    "sizes": [
+      { "id": "S", "name": "S", "ml": 250, "factor": 1 },
+      { "id": "M", "name": "M", "ml": 350, "factor": 1.25 },
+      { "id": "L", "name": "L", "ml": 450, "factor": 1.5 }
+    ],
+    "milks": [
+      { "id": "none", "name": "Без молока", "price": 0, "kcal": 0, "vegan": true },
+      { "id": "cow", "name": "Коров'яче 2,5%", "price": 0, "kcal": 100, "vegan": false },
+      { "id": "lactose-free", "name": "Безлактозне", "price": 10, "kcal": 95, "vegan": false },
+      { "id": "oat", "name": "Вівсяне", "price": 15, "kcal": 90, "vegan": true },
+      { "id": "almond", "name": "Мигдальне", "price": 18, "kcal": 50, "vegan": true },
+      { "id": "coconut", "name": "Кокосове", "price": 18, "kcal": 70, "vegan": true }
+    ],
+    "syrups": [
+      { "id": "vanilla", "name": "Ваніль", "price": 12, "kcal": 60 },
+      { "id": "caramel", "name": "Карамель", "price": 12, "kcal": 60 },
+      { "id": "salted-caramel", "name": "Солона карамель", "price": 14, "kcal": 65 },
+      { "id": "hazelnut", "name": "Лісовий горіх", "price": 12, "kcal": 60 },
+      { "id": "lavender", "name": "Лаванда", "price": 14, "kcal": 55 },
+      { "id": "coconut-syrup", "name": "Кокос", "price": 12, "kcal": 60 }
+    ],
+    "toppings": [
+      { "id": "cream", "name": "Збиті вершки", "price": 15, "kcal": 80, "vegan": false },
+      { "id": "cinnamon", "name": "Кориця", "price": 5, "kcal": 2, "vegan": true },
+      { "id": "marshmallow", "name": "Маршмелоу", "price": 10, "kcal": 45, "vegan": false },
+      { "id": "choco", "name": "Шоколадна крихта", "price": 10, "kcal": 50, "vegan": true }
+    ],
+    "extraShot": { "price": 20, "max": 3, "kcal": 5 },
+    "icedPrice": 5,
+    "maxSyrups": 3,
+    "maxQty": 10
+  },
+  "promoCodes": {
+    "LAB10": { "type": "percent", "value": 10, "label": "Знижка 10% на замовлення" },
+    "FIRSTCUP": { "type": "fixed", "value": 20, "minTotal": 100, "label": "−20 ₴ на перше замовлення від 100 ₴" }
+  },
+  "reviews": [
+    { "name": "Ірина", "role": "студентка", "rating": 5, "text": "Зібрала в конструкторі вівсяний лате з лавандою і забрала дорогою на пари. Ціну побачила одразу, без сюрпризів на касі." },
+    { "name": "Андрій", "role": "розробник", "rating": 5, "text": "Найкращий колд брю у районі. Зручно, що замовлення можна підготувати заздалегідь." },
+    { "name": "Оксана", "role": "мама двох дітей", "rating": 4, "text": "Дітям — какао з маршмелоу, мені — флет-вайт. Затишно, є куточок для малечі." },
+    { "name": "Максим", "role": "фотограф", "rating": 5, "text": "Еспресо-тонік влітку — must have. Бариста знають, що роблять." },
+    { "name": "Соломія", "role": "дизайнерка", "rating": 5, "text": "Гарний інтер'єр і темна тема на сайті — дрібниця, а приємно." }
+  ]
+}

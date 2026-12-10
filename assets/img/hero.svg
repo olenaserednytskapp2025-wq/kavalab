@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#f3e9dc"/>
+      <stop offset="1" stop-color="#e6d0b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f3e9dc"/>
+    </linearGradient>
+  </defs>
+  <circle cx="280" cy="230" r="220" fill="url(#bg)"/>
+  <!-- блюдце -->
+  <ellipse cx="260" cy="392" rx="170" ry="30" fill="#d3b08a"/>
+  <ellipse cx="260" cy="384" rx="150" ry="22" fill="#fffaf3" stroke="#37241a" stroke-width="5"/>
+  <!-- чашка -->
+  <path d="M130 220h260v40c0 72-58 124-130 124s-130-52-130-124z" fill="url(#cup)" stroke="#37241a" stroke-width="6"/>
+  <path d="M388 246h20a44 44 0 0 1 0 88h-36" fill="none" stroke="#37241a" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="260" cy="220" rx="130" ry="30" fill="#a2703f" stroke="#37241a" stroke-width="6"/>
+  <ellipse cx="260" cy="222" rx="108" ry="22" fill="#d9b88f"/>
+  <!-- латте-арт серце -->
+  <path d="M260 238c-28-14-44-28-30-40 10-8 22-4 30 6 8-10 20-14 30-6 14 12-2 26-30 40z" fill="#fffaf3"/>
+  <!-- пара -->
+  <g fill="none" stroke="#bd8c5e" stroke-width="7" stroke-linecap="round" opacity=".8">
+    <path d="M220 170c-14-20 14-28 0-52"/>
+    <path d="M262 160c-14-20 14-28 0-52"/>
+    <path d="M304 170c-14-20 14-28 0-52"/>
+  </g>
+  <!-- колба -->
+  <g transform="translate(420 70)">
+    <path d="M30 0h40v8h-6v44l34 58a14 14 0 0 1-12 21H14a14 14 0 0 1-12-21l34-58V8h-6z" fill="#ffffff" stroke="#37241a" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M12 96h76l9 15a8 8 0 0 1-7 12H10a8 8 0 0 1-7-12z" fill="#6b432a"/>
+    <circle cx="44" cy="80" r="5" fill="#2f8f7b"/>
+    <circle cx="58" cy="66" r="3.5" fill="#2f8f7b"/>
+  </g>
+  <!-- зерна -->
+  <g fill="#6b432a" stroke="#37241a" stroke-width="3">
+    <g transform="translate(70 120) rotate(-30)"><ellipse rx="22" ry="15"/><path d="M-18 0c10-8 26 8 36 0" fill="none" stroke="#37241a"/></g>
+    <g transform="translate(110 330) rotate(20)"><ellipse rx="18" ry="12"/><path d="M-14 0c8-6 20 6 28 0" fill="none"/></g>
+    <g transform="translate(470 330) rotate(-15)"><ellipse rx="20" ry="13"/><path d="M-16 0c8-6 24 6 32 0" fill="none"/></g>
+  </g>
+</svg>

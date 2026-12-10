@@ -1,0 +1,162 @@
+/*
+ * Невеликий набір компонентних класів, що повторюються на всіх сторінках.
+ * Основна стилізація зроблена утилітами Tailwind безпосередньо в HTML.
+ * Кольори відповідають палітрі coffee з tw-config.js.
+ */
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Навігація */
+.nav-link {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  color: #4f3223;
+  text-decoration: none;
+  transition: background-color .15s, color .15s;
+}
+.nav-link:hover { background: #f3e9dc; color: #1d140f; }
+.nav-link[aria-current="page"] { background: #37241a; color: #fffaf3; }
+.dark .nav-link { color: #e6d0b6; }
+.dark .nav-link:hover { background: #37241a; color: #fffaf3; }
+.dark .nav-link[aria-current="page"] { background: #e6d0b6; color: #1d140f; }
+
+/* Кнопки-іконки в шапці */
+.icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  border: 1px solid #e6d0b6;
+  color: #37241a;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color .15s;
+}
+.icon-btn:hover { background: #f3e9dc; }
+.dark .icon-btn { border-color: #4f3223; color: #f3e9dc; }
+.dark .icon-btn:hover { background: #37241a; }
+
+/* Основні кнопки */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color .15s, color .15s, border-color .15s, transform .1s;
+}
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-primary { background: #37241a; color: #fffaf3; }
+.btn-primary:hover:not(:disabled) { background: #6b432a; }
+.dark .btn-primary { background: #e6d0b6; color: #1d140f; }
+.dark .btn-primary:hover:not(:disabled) { background: #fffaf3; }
+.btn-outline { border-color: #bd8c5e; color: #37241a; background: transparent; }
+.btn-outline:hover:not(:disabled) { background: #f3e9dc; }
+.dark .btn-outline { border-color: #865832; color: #f3e9dc; }
+.dark .btn-outline:hover:not(:disabled) { background: #37241a; }
+.btn-sm { padding: 0.45rem 0.9rem; font-size: .875rem; }
+
+/* Видимий фокус для клавіатури */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #2f8f7b;
+  outline-offset: 2px;
+}
+
+/* Картки */
+.card {
+  background: #ffffff;
+  border: 1px solid #f3e9dc;
+  border-radius: 1.25rem;
+  box-shadow: 0 1px 2px rgba(55, 36, 26, .06);
+}
+.dark .card { background: #2a1d16; border-color: #4f3223; }
+
+/* Поля форм */
+.field {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d3b08a;
+  background: #fff;
+  color: #1d140f;
+}
+.field::placeholder { color: #8a6a55; }
+.dark .field { background: #1d140f; border-color: #6b432a; color: #faf6f1; }
+.dark .field::placeholder { color: #bd8c5e; }
+.field[aria-invalid="true"] { border-color: #b42318; box-shadow: 0 0 0 1px #b42318; }
+.dark .field[aria-invalid="true"] { border-color: #f97066; box-shadow: 0 0 0 1px #f97066; }
+.field-error { color: #b42318; font-size: .875rem; margin-top: .25rem; min-height: 1.25rem; }
+.dark .field-error { color: #fda29b; }
+
+/* Чіпи-фільтри та радіо-плитки конструктора */
+.chip {
+  padding: 0.45rem 0.95rem;
+  border-radius: 9999px;
+  border: 1px solid #d3b08a;
+  font-size: .875rem;
+  font-weight: 500;
+  color: #4f3223;
+  background: transparent;
+  cursor: pointer;
+}
+.chip[aria-pressed="true"] { background: #37241a; border-color: #37241a; color: #fffaf3; }
+.dark .chip { border-color: #6b432a; color: #e6d0b6; }
+.dark .chip[aria-pressed="true"] { background: #e6d0b6; border-color: #e6d0b6; color: #1d140f; }
+
+.option-tile { position: relative; display: block; }
+.option-tile input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.option-tile span.tile {
+  display: flex; flex-direction: column; gap: .15rem;
+  padding: .7rem .85rem;
+  border-radius: .9rem;
+  border: 1.5px solid #e6d0b6;
+  background: #fff;
+  transition: border-color .15s, background-color .15s;
+}
+.dark .option-tile span.tile { background: #1d140f; border-color: #4f3223; }
+.option-tile input:checked + span.tile { border-color: #37241a; background: #f3e9dc; }
+.dark .option-tile input:checked + span.tile { border-color: #e6d0b6; background: #37241a; }
+.option-tile input:focus-visible + span.tile { outline: 3px solid #2f8f7b; outline-offset: 2px; }
+.option-tile input:disabled + span.tile { opacity: .4; cursor: not-allowed; text-decoration: line-through; }
+
+/* Нативне модальне вікно <dialog> */
+dialog.modal {
+  width: min(32rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: 0;
+  border: none;
+  border-radius: 1.25rem;
+  background: #fffaf3;
+  color: #1d140f;
+}
+.dark dialog.modal { background: #2a1d16; color: #faf6f1; }
+dialog.modal::backdrop { background: rgba(29, 20, 15, .6); backdrop-filter: blur(2px); }
+
+/* Swiper — фірмові кольори */
+.swiper { --swiper-theme-color: #6b432a; --swiper-pagination-bullet-inactive-color: #bd8c5e; }
+.dark .swiper { --swiper-theme-color: #e6d0b6; }
+.swiper-pagination { position: static !important; margin-top: 1rem; }
+
+/* Повзунок порівняння */
+input[type="range"] { accent-color: #6b432a; }
+.dark input[type="range"] { accent-color: #d3b08a; }
+input[type="checkbox"] { accent-color: #6b432a; }

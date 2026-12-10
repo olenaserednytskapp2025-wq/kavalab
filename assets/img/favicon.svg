@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>КаваLab</title>
+  <rect width="64" height="64" rx="16" fill="#37241a"/>
+  <path d="M25 12h14v4h-2v11l11 18a5 5 0 0 1-4.3 7.6H20.3A5 5 0 0 1 16 45l11-18V16h-2z" fill="#fffaf3"/>
+  <path d="M21.6 40h20.8l3 5a2 2 0 0 1-1.7 3H20.3a2 2 0 0 1-1.7-3z" fill="#a2703f"/>
+  <circle cx="30" cy="35" r="2" fill="#2f8f7b"/>
+  <circle cx="35" cy="31" r="1.4" fill="#2f8f7b"/>
+</svg>
