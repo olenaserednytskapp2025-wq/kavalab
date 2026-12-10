@@ -1,13 +1,36 @@
 ﻿# Простий локальний сервер для перегляду сайту без Node.js / Python.
-# Запуск: powershell -ExecutionPolicy Bypass -File serve.ps1 [-Port 8080]
+# Запуск: подвійний клік по «start.bat» або
+#   powershell -ExecutionPolicy Bypass -File serve.ps1 [-Port 5500] [-NoBrowser]
+# Якщо порт зайнятий іншою програмою, сервер сам бере наступний вільний.
 # POST-запити (форма контактів) отримують відповідь 200 — імітація Netlify Forms.
-param([int]$Port = 8080)
+param([int]$Port = 5500, [switch]$NoBrowser)
 
 $root = $PSScriptRoot
-$listener = New-Object System.Net.HttpListener
-$listener.Prefixes.Add("http://localhost:$Port/")
-$listener.Start()
-Write-Host "КаваLab: http://localhost:$Port/  (Ctrl+C — зупинити)"
+$listener = $null
+for ($p = $Port; $p -lt $Port + 20; $p++) {
+  $candidate = New-Object System.Net.HttpListener
+  $candidate.Prefixes.Add("http://localhost:$p/")
+  try {
+    $candidate.Start()
+    $listener = $candidate
+    $Port = $p
+    break
+  } catch {
+    $candidate.Close()
+  }
+}
+if (-not $listener) {
+  Write-Host "Не вдалося знайти вільний порт у діапазоні $Port-$($Port + 19)." -ForegroundColor Red
+  Read-Host 'Натисніть Enter, щоб закрити'
+  exit 1
+}
+
+$url = "http://localhost:$Port/"
+Write-Host ''
+Write-Host "  КаваLab запущено: $url" -ForegroundColor Green
+Write-Host '  Не закривайте це вікно, поки переглядаєте сайт. Зупинити: Ctrl+C.'
+Write-Host ''
+if (-not $NoBrowser) { Start-Process $url }
 
 $types = @{
   '.html' = 'text/html; charset=utf-8'; '.css' = 'text/css; charset=utf-8'
