@@ -203,11 +203,11 @@ Chrome → DevTools (F12) → вкладка **Lighthouse** → режими *Mo
 
 ---
 
-## 5. Репозиторій GitHub ✏️
-Посилання: https://github.com/______/kavalab
+## 5. Репозиторій GitHub
+Посилання: https://github.com/olenaserednytskapp2025-wq/kavalab
 
-## 6. Опублікований сайт ✏️
-Посилання: https://______.netlify.app (авторизація не потрібна)
+## 6. Опублікований сайт
+Посилання: https://kavalab-lviv.netlify.app (авторизація не потрібна)
 
 ---
 

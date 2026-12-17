@@ -3,7 +3,8 @@
 Навчальний вебпроєкт (MVP) за темою №11 «Кав'ярня «КаваLab»» самостійної роботи з дисципліни
 «Технології веброзробки та дизайну». Кав'ярня, адреса й контакти вигадані.
 
-**Сайт:** https://kavalab.netlify.app *(замініть на свою адресу після деплою)*  
+**Сайт:** https://kavalab-lviv.netlify.app  
+**Код:** https://github.com/olenaserednytskapp2025-wq/kavalab  
 **Звіт:** [docs/REPORT.md](docs/REPORT.md)
 
 ## Можливості
@@ -67,7 +68,7 @@ npm run build      # результат у dist/
    і задайте назву субдомену (*Site configuration → Change site name*), наприклад `kavalab-<прізвище>`.
 3. У GitHub: *Settings → Secrets and variables → Actions* додайте `NETLIFY_AUTH_TOKEN` і `NETLIFY_SITE_ID`.
 4. Кожен `git push` у `main` запускає тести, збірку, аудит Lighthouse і деплой.
-5. Замініть `kavalab.netlify.app` на свою адресу в `<head>` сторінок, `robots.txt` і `sitemap.xml`.
+5. Замініть `kavalab-lviv.netlify.app` на свою адресу в `<head>` сторінок, `robots.txt` і `sitemap.xml`.
 6. У Netlify увімкніть *Forms → Enable form detection*, щоб приходили повідомлення з форми контактів.
 
 ## Ліцензія та джерела

@@ -58,7 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: production
-      url: https://kavalab.netlify.app
+      url: https://kavalab-lviv.netlify.app
     steps:
       - uses: actions/download-artifact@v4
         with:

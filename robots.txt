@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://kavalab.netlify.app/sitemap.xml
+Sitemap: https://kavalab-lviv.netlify.app/sitemap.xml
